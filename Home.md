@@ -45,17 +45,17 @@ term
 ### Task List
 - [x] Write the press release
 - [ ] Update the website
-- [ ] Contact the media
-2)[checkout markdown cheatsheet](https://www.markdownguide.org/cheat-sheet/)
+- [ ] Contact the media<br><br>
+##2)[checkout markdown cheatsheet](https://www.markdownguide.org/cheat-sheet/)
 
 
 ## 3)Uml:[checkout this](https://www.uml.org/)
 ###Notes/cheatsheet
-visibility 
--  private
-+ public 
-# protected 
-- package/default 
+visibility <br>
+-  private<br>
++ public <br>
+# protected <br>
+- package/default <br>
 
 
 three different parts
@@ -64,23 +64,23 @@ three different parts
 eg -attributename : type 
 3.) methods visibilty <camelcase> ()
 
-1)inhertiance   ---->
-####abstract class is in italics 
+1)inhertiance   ----> <br>
+####abstract class is in italics <br> 
 
 
-2)ASSOICATION -------- (SIMPLE LINE)
-####AGGREATATION OPENDAIMOND
- /\	
-/  \_____________________
-\  /
- \/
-Denoted by the open diamond 
+2)ASSOICATION -------- (SIMPLE LINE) <br>
+####AGGREATATION OPENDAIMOND <br>
+ /\<<br>	
+/  \____________________<br>
+\  /<br>
+ \/<br>
+Denoted by the open diamond <br>
 
-3)COMPOSITON
-###When a child object cannot exists without a exitence of parent object. its called comppostion
+3)COMPOSITON <br>
+###When a child object cannot exists without a exitence of parent object. its called comppostion <br>
 
-  //\\	
-  MMMM_____________________ 
-  wWWW
-  \\//
-denoted by the closed diamond
+  //\\<br>	
+  MMMM_____________________<br> 
+  wWWW<br>
+  \\//<br>
+denoted by the closed diamond <br>
