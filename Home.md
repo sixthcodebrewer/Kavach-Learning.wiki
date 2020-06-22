@@ -65,22 +65,12 @@ eg -attributename : type
 3.) methods visibilty <camelcase> ()
 
 1)inhertiance   ----> <br>
-####abstract class is in italics <br> 
-
+abstract class is in italics <br> 
 
 2)ASSOICATION -------- (SIMPLE LINE) <br>
-####AGGREATATION OPENDAIMOND <br>
- /\<<br>	
-/  \____________________<br>
-\  /<br>
- \/<br>
+AGGREATATION OPENDAIMOND <br>
 Denoted by the open diamond <br>
 
 3)COMPOSITON <br>
 ###When a child object cannot exists without a exitence of parent object. its called comppostion <br>
-
-  //\\<br>	
-  MMMM_____________________<br> 
-  wWWW<br>
-  \\//<br>
 denoted by the closed diamond <br>
